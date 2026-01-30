@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">AppGuiaTurismo</string>
+
+    <string name="titulo_cumbemayo">Cumbemayo</string>
+    <string name="desc_cumbemayo">A 3,500 m.s.n.m., este impresionante bosque de piedras alberga un acueducto pre-incaico tallado en roca viva, considerado una de las obras de ingeniería hidráulica más notables de la América Precolombina.</string>
+
+    <string name="titulo_otuzco">Ventanillas de Otuzco</string>
+    <string name="desc_otuzco">Una necrópolis de origen preincaico excavada en paredes de roca volcánica. Estas criptas rectangulares parecen ventanitas superpuestas que servían para enterramientos múltiples.</string>
+
+    <string name="titulo_banos">Baños del Inca</string>
+    <string name="desc_banos">Aguas termales medicinales que superan los 70°C. Históricamente conocido como Pultumarca, fue el lugar de descanso del Inca Atahualpa antes de su encuentro con los españoles.</string>
+
+    <string name="titulo_rescate">Cuarto del Rescate</string>
+    <string name="desc_rescate">El único vestigio inca que se conserva en la ciudad. Es el lugar donde el Inca Atahualpa ofreció llenar una habitación de oro y dos de plata a cambio de su libertad.</string>
+
+    <string name="titulo_apolonia">Mirador Santa Apolonia</string>
+    <string name="desc_apolonia">Ubicado en el cerro del mismo nombre, ofrece la mejor vista panorámica de todo el valle y la ciudad de Cajamarca. En la cima se encuentra la famosa Silla del Inca.</string>
+
+    <string name="titulo_porcon">Granja Porcón</string>
+    <string name="desc_porcon">Un ejemplo exitoso de cooperativa comunal rodeada de inmensos bosques de pinos. Podrás ver vicuñas, venados y participar en actividades agrícolas y de agroturismo.</string>
+
+    <string name="titulo_laguna">Laguna San Nicolás</string>
+    <string name="desc_laguna">Situada en el distrito de Namora, esta laguna es perfecta para paseos en bote de totora. Sus aguas azules y tranquilas reflejan el cielo serrano, creando un ambiente de paz.</string>
+
+    <string name="titulo_kuntur">Complejo Kuntur Wasi</string>
+    <string name="desc_kuntur">Significa Casa del Cóndor. Es un centro ceremonial prechavín en la cima de un cerro, famoso por sus plazas hundidas y monolitos de piedra con rasgos felinos.</string>
+
+</resources>
